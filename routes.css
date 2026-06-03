@@ -1,0 +1,360 @@
+*{
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+body::-webkit-scrollbar {   
+  display: none;
+}
+.main1{
+  display: flex;
+  width: 100%;
+  
+}
+.main1 .sidebar{
+  width: 15%;
+  height: 100%;
+  position:fixed;
+  background-image: url(img/sidebarbg.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+.main1 .sidebar img{
+  width: 65%;
+  margin-left: 20px;
+}
+.main1 .sidebar h4{
+  margin-left: 20px;
+  font-family: 'Montserrat' ,sans-serif;
+  color: white;
+}
+.main1 .sidebar h6{
+  margin-left: 38px;
+  font-family: 'Poppins' ,sans-serif;
+  color: white;
+  margin-bottom: 10px;
+  
+}
+.main1 .sidebar .navlink{
+  width: 90%;
+  display: flex;
+  border-radius: 10px;
+  padding: 15px 20px;
+  gap: 25px;
+  margin: auto;
+  margin-bottom: 3px;
+}
+.main1 .sidebar a{
+  text-decoration: none;
+  font-family: 'Poppins' ,sans-serif;
+  color: white;
+  font-size: 12px;
+  
+}
+.main1 .sidebar i{
+  font-size: 15px;
+  color: white;
+}
+.main1 .sidebar #active{
+  background-color:  #0b8659;
+}
+.main1 .sidebar .navlink:hover{
+  background-color: #0b8659;
+}
+.main1 .sidebar #logout{
+  margin-top: 270px;
+  background-color: #035d3ca1;
+}
+.main1 .sidebar #logout:hover{
+  background-color: #0b8659;
+}
+.content{
+  width: 85%;
+  margin-left: 15%;
+  min-height: 100vh;
+  
+}
+.content .content1{
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  padding-top: 10px;
+  padding: 10px 40px;
+  background-color: white;
+  border-bottom: 1px solid  #013220;
+}
+.content .content1 .part1 h4{
+  font-family: 'Montserrat' ,sans-serif;
+  color: #013220;
+  font-size: 24px;
+  padding-top: 5px;
+  font-weight: 400;
+}
+.content .content1 .part1 h5{
+  font-family: 'Poppins' ,sans-serif;
+  color: #0b8659;
+}
+.content .content1 .part2{
+  display: flex;
+  justify-self:end;
+  align-items: center;
+  position: relative;
+}
+.content .content1 .part2 img{
+  width: 40px;
+  margin: 5px;
+  
+}
+.content .content1 .part2 .profile{
+  position: absolute;
+  width: 150px;
+  margin-top: 225px;
+  transform: translateX(-80px);
+  text-align: center;
+  background-color: white ;
+  padding-bottom: 20px;
+  padding-left: 20px;
+  padding-right: 20px;
+  border-radius: 20px;
+  overflow: hidden;
+  display: none;
+  z-index: 2;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+.content .content1 .part2 .profile img{
+  width: 60px;
+}
+.content .content1 .part2 .profile p{
+  font-size: 70%;
+  padding-top: 5px;
+}
+.content .content1 .part2 .profile button{
+  margin-top: 10px;
+  padding: 3px 8px;
+  border: none;
+  border-radius: 5px;
+  color: #0b8659;
+  font-family: 'Poppins' ,sans-serif;
+  background-color:  #0b86593f;
+  border: 1px solid  #0b8659;
+  cursor: pointer;
+}
+.content .content1 .part2 .profile button:hover{
+  color: #ffffff;
+  background-color:  #0b8659;
+}
+.content .content2{
+  margin-top: 20px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+
+}
+.content .content2 h2 {
+  margin-left: 40px;
+  font-family: 'Montserrat' ,sans-serif;
+  color: #013220;
+}
+.content .content2 button{
+  padding: 10px;
+  border: none;
+  background-color:#035d3c;
+  border-radius: 5px;
+  color: white;
+  font-family: 'Montserrat' ,sans-serif;
+  cursor: pointer;
+  margin-right: 40px;
+  box-shadow: 1px 1px 5px rgb(255, 255, 255);
+}
+.content .content3{
+  width: 80%;
+  text-align: center;
+  margin: 30px auto;
+  margin-bottom: 0px;
+  display: none;
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+.content .content3 input{
+  width: 30%;
+  height: 35px;
+  margin: 10px 0px;
+  outline: none;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  box-shadow: 0 0 10px #035d3c64;
+}
+.content .content3 .btn{
+  padding: 10px;
+  width: 150px;
+  border: none;
+  background-color:#035d3c;
+  border-radius: 5px;
+  color: white;
+  font-family: 'Montserrat' ,sans-serif;
+  cursor: pointer;
+  box-shadow: 1px 1px 5px rgb(255, 255, 255);
+  margin-left: 90px;
+}
+.content .content31{
+  width: 80%;
+  text-align: center;
+  margin: 30px auto;
+  margin-bottom: 0px;
+  display: none;
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  padding-top: 10px;
+}
+.content .content31 input{
+  width: 30%;
+  height: 35px;
+  margin: 10px 0px;
+  outline: none;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  box-shadow: 0 0 10px #035d3c64;
+}
+.content .content31 .btn{
+  padding: 10px;
+  width: 150px;
+  border: none;
+  background-color:#035d3c;
+  border-radius: 5px;
+  color: white;
+  font-family: 'Montserrat' ,sans-serif;
+  cursor: pointer;
+  box-shadow: 1px 1px 5px rgb(255, 255, 255);
+  margin-left: 90px;
+
+}
+.content .content31 .hidebtn{
+  padding: 10px;
+  border: none;
+  background-color:#befce6;
+  border-radius: 5px;
+  color:#013220;
+  font-family: 'Montserrat' ,sans-serif;
+  cursor: pointer;
+  box-shadow: 1px 1px 5px rgb(255, 255, 255);
+  margin-left: 96%;
+}
+.content .content4{
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  padding-top: 40px;
+  padding-left: 30px;
+  gap: 15px;
+  padding-bottom: 20px;
+}
+.content .content4 .routecard{
+  width: 32%;
+  background-color: white;
+  border-radius: 10px;
+  border: 1px solid rgba(179, 177, 177, 0.572);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  padding-bottom: 15px;
+
+}
+.content .content4 .routecard img{
+  width: 100%;
+}
+.content .content4 .routecard .heading{
+  display: flex;
+  align-items: center;
+  margin-left: 15px;
+
+}
+.content .content4 .routecard .heading i{
+  padding: 5px;
+  border-radius: 20%;
+  color: white;
+  background-color:#035d3c;
+}
+.content .content4 .routecard .heading h2{
+  font-family: 'Montserrat' ,sans-serif;
+  color:#013220;
+  font-size: 15px;
+  padding-top: 10px;
+  padding-left: 12px;
+  padding-bottom: 8px;
+}
+.content .content4 .routecard .detail{
+  margin: auto;
+  display: flex;
+  width: 80%;
+  justify-content:space-between;
+
+
+}
+.content .content4 .routecard .detail .answer{
+  color: #035d3c;
+}
+.content .content4 .routecard #one{
+  width: 93%;
+  margin: auto;
+}
+.content .content4 .routecard #three{
+  width: 93%;
+  margin: auto;
+  margin-top: 12px;
+}
+
+.content .content4 .routecard h6{
+  padding-left: 12px;
+  font-size: 13px;
+  padding-top: 10px;
+}
+.content .content4 .routecard button{
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-family: 'Montserrat' ,sans-serif;
+  cursor: pointer;
+  width: 40%;
+  box-shadow: 1px 1px 5px rgb(255, 255, 255);
+  margin-top: 10px;
+  margin-left: 20px;
+}
+.content .content4 .routecard #delete{
+  background-color: rgba(255, 0, 0, 0.1);
+  color: red;
+  box-shadow: 0 0px 2px red;
+  
+}
+.content .content4 .routecard #delete:hover{
+  background-color: rgb(255, 0, 0);
+  color: rgb(255, 255, 255);
+  box-shadow: 0 0px 2px red;
+}
+.content .content4 .routecard #edit{
+  background-color: #035d3c25;
+  color: #035d3c;
+  box-shadow: 0 0px 2px #035d3c;
+}
+.content .content4 .routecard #edit:hover{
+  background-color: #035d3c;
+  color: #ffffff;
+  box-shadow: 0 0px 2px #035d3c;
+}
+
+
+
+
+
+
+
